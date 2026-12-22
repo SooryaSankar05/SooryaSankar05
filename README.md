@@ -8,7 +8,7 @@ I'm looking for a full-time AI/ML role. You can reach me on [LinkedIn](https://w
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| Beyond the Model: A Production-Ready Machine Learning Lifecycle Framework for Cross-Domain Forecasting (code not public yet) | Predicts crop yield across Indian states and explains each prediction | LightGBM, SHAP, FastAPI |
+| AgroPredict (code not public yet) | Predicts crop yield across Indian states and explains each prediction | LightGBM, SHAP, FastAPI |
 | StockRAG (code not public yet) | Answers questions from SEC filings with citations | Qdrant, Llama 3, FastAPI, React |
 | [SentriFusion](https://github.com/SooryaSankar05/sentrufusion) | Surveillance on a Raspberry Pi using video and audio. The repo has the face-recognition dashboard | YOLOv8, OpenCV, Streamlit |
 | [MoneyMind](https://github.com/SooryaSankar05/finance-tracker) | Tracks personal finances and imports transactions from SMS | React, Node.js, MongoDB, Gemini |
